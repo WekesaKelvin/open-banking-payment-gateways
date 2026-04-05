@@ -1,4 +1,4 @@
-# API Manager II
+# Open Banking Connector
 
 A modern web application for managing Open Bank Project (OBP) APIs, built with SvelteKit, TypeScript, and Tailwind CSS.
 
